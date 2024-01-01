@@ -1,6 +1,6 @@
-package com.example.gamezone.models
+package com.example.gamezone.model
 
-import com.example.gamezone.utils.PasswordEncoder
+import com.example.gamezone.utils.PasswordEncoders
 import jakarta.persistence.*
 import java.time.LocalDateTime
 
@@ -44,6 +44,6 @@ data class ApiDeveloperModel(
 
 ) {
     fun matchPassword(password: String): Boolean {
-        return PasswordEncoder.passwordEncoder.matches(password, this.password)
+        return PasswordEncoders.passwordEncoder.matches(password, this.password)
     }
 }

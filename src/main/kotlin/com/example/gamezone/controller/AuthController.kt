@@ -1,15 +1,15 @@
 package com.example.gamezone.controller
 
-import com.example.gamezone.dtos.RegisterDto
-import com.example.gamezone.exaption.EmailAlreadyExistsException
-import com.example.gamezone.exaption.EmailAlreadyExistsExceptionDataIntegrity
-import com.example.gamezone.exaption.GlobalException
-import com.example.gamezone.exaption.UsernameAlreadyExistsException
-import com.example.gamezone.exaption.response.ApiResponseMessages
+import com.example.gamezone.dto.RegisterDto
+import com.example.gamezone.exaptions.EmailAlreadyExistsException
+import com.example.gamezone.exaptions.EmailAlreadyExistsExceptionDataIntegrity
+import com.example.gamezone.exaptions.GlobalException
+import com.example.gamezone.exaptions.UsernameAlreadyExistsException
+import com.example.gamezone.exaptions.response.ApiResponseMessages
 import com.example.gamezone.services.UserServices
-import com.example.gamezone.services.apideveloper.ApiDeveloperAuthService
-import com.example.gamezone.services.gamedeveloper.GameDeveloperAuthService
-import com.example.gamezone.services.player.PlayerAuthService
+import com.example.gamezone.services.apidevelopers.ApiDeveloperAuthService
+import com.example.gamezone.services.gamedevelopers.GameDeveloperAuthService
+import com.example.gamezone.services.players.PlayerAuthService
 import com.example.gamezone.utils.errorResponse
 import com.example.gamezone.utils.isValidEmail
 import com.example.gamezone.utils.isValidPassword

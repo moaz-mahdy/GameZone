@@ -1,6 +1,6 @@
-package com.example.gamezone.services.gamedeveloper
+package com.example.gamezone.services.gamedevelopers
 
-import com.example.gamezone.models.GameDeveloperModel
+import com.example.gamezone.model.GameDeveloperModel
 import com.example.gamezone.repo.gamedeveloper.auth.GameDeveloperRepo
 import org.springframework.beans.factory.annotation.Autowired
 import org.springframework.stereotype.Service

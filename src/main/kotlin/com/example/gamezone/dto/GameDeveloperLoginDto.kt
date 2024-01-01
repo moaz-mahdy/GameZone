@@ -1,4 +1,4 @@
-package com.example.gamezone.dtos
+package com.example.gamezone.dto
 
 data class GameDeveloperLoginDto (
     val username: String?,

@@ -1,4 +1,4 @@
-package com.example.gamezone.exaption
+package com.example.gamezone.exaptions
 
 import javax.naming.AuthenticationException
 

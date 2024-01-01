@@ -1,6 +1,6 @@
 package com.example.gamezone.utils
 
-import com.example.gamezone.exaption.response.ApiResponse
+import com.example.gamezone.exaptions.response.ApiResponse
 import org.springframework.beans.factory.annotation.Value
 import org.springframework.http.HttpStatus
 import org.springframework.http.ResponseEntity

@@ -1,3 +1,3 @@
-package com.example.gamezone.exaption
+package com.example.gamezone.exaptions
 
 class EmailAlreadyExistsException(message: String) : RuntimeException(message)

@@ -1,8 +1,7 @@
-package com.example.gamezone.models
+package com.example.gamezone.model
 
-import com.example.gamezone.utils.PasswordEncoder
+import com.example.gamezone.utils.PasswordEncoders
 import jakarta.persistence.*
-import org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder
 
 @Entity
 @Table(name = "Developer")
@@ -25,6 +24,6 @@ data class GameDeveloperModel (
     var country: String = ""
 ) {
     fun matchPassword(password: String): Boolean {
-        return PasswordEncoder.passwordEncoder.matches(password, this.password)
+        return PasswordEncoders.passwordEncoder.matches(password, this.password)
     }
 }
