@@ -1,9 +1,9 @@
 package com.example.gamezone.services
 
-import com.example.gamezone.model.ApiDeveloperModel
-import com.example.gamezone.model.GameDeveloperModel
-import com.example.gamezone.model.PlayerModel
-import com.example.gamezone.model.UserType
+import com.example.gamezone.models.ApiDeveloperModel
+import com.example.gamezone.models.GameDeveloperModel
+import com.example.gamezone.models.PlayerModel
+import com.example.gamezone.models.UserType
 import com.example.gamezone.repo.apideveloper.auth.ApiDeveloperRepo
 import com.example.gamezone.repo.gamedeveloper.auth.GameDeveloperRepo
 import com.example.gamezone.repo.player.PlayerRepo

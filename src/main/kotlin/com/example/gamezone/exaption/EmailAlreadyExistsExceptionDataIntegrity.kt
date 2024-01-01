@@ -1,4 +1,4 @@
-package com.example.gamezone.exaptions
+package com.example.gamezone.exaption
 
 import org.springframework.dao.DataIntegrityViolationException
 

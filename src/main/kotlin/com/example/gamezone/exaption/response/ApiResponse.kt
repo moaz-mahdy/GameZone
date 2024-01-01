@@ -1,4 +1,4 @@
-package com.example.gamezone.exaptions.response
+package com.example.gamezone.exaption.response
 
 import org.springframework.http.HttpStatus
 

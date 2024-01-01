@@ -2,6 +2,6 @@ package com.example.gamezone.utils
 
 import org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder
 
-object PasswordEncoders {
+object PasswordEncoder {
     val passwordEncoder = BCryptPasswordEncoder()
 }

@@ -1,6 +1,6 @@
-package com.example.gamezone.model
+package com.example.gamezone.models
 
-import com.example.gamezone.utils.PasswordEncoders
+import com.example.gamezone.utils.PasswordEncoder
 import jakarta.persistence.*
 
 @Entity
@@ -24,6 +24,6 @@ data class GameDeveloperModel (
     var country: String = ""
 ) {
     fun matchPassword(password: String): Boolean {
-        return PasswordEncoders.passwordEncoder.matches(password, this.password)
+        return PasswordEncoder.passwordEncoder.matches(password, this.password)
     }
 }

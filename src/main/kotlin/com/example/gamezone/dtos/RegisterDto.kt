@@ -1,6 +1,6 @@
-package com.example.gamezone.dto
+package com.example.gamezone.dtos
 
-import com.example.gamezone.model.UserType
+import com.example.gamezone.models.UserType
 
 data class RegisterDto (
 
